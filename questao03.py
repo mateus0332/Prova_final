@@ -5,7 +5,7 @@ print()
 
 
 for i in range(12):
-    numero = float(input(f"digite o numero {i + 1}: "))
+    numero = int(input(f"digite o numero {i + 1}: "))
     numeros.append(numero)
 
 numeros.sort()
